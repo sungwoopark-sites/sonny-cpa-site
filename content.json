@@ -1,0 +1,16 @@
+{
+  "business_name": "Sonny & Company, CPA",
+  "phone": "(714) 533-2600",
+  "email": "info@sonnycpa.com",
+  "address": "950 South Coast Dr. Suite 195, Costa Mesa, CA 92626",
+  "tagline": "Relationship, Excellence and Integrity",
+  "about": "Sonny & Company, CPA is committed to Relationship, Excellence and Integrity. We build and earn Trust through accounting, tax, and consulting services. Our goal is to help businesses make the best financial decisions, so you can continue to profit and grow.",
+  "services_tax": ["Income Tax Preparation (Personal & Corporate)", "Small Business Tax Preparation", "Tax Planning & IRS Representation", "Business Taxes", "Personal Income Tax", "Tax Audit Services", "Real Estate Taxes", "Section 1031 Exchange", "Real Estate Investments"],
+  "services_accounting": ["Accounting & Bookkeeping Services", "Payroll Services", "QuickBooks Services", "Financial Planning Services"],
+  "services_consulting": ["Business Consulting", "Start-Up Business Advisory", "CFO Services (Part-Time/Outsourced)", "Not-for-Profit Services", "Business Plan Development"],
+  "industries": ["Healthcare", "Printing", "Restaurants", "Real Estate", "Professional Services", "Construction", "Manufacturing", "Dealerships", "Non-Profit Organizations"],
+  "service_area": "Orange County, CA and surrounding cities including Anaheim, Irvine, Santa Ana, Fullerton. Accept clients statewide and nationally.",
+  "testimonials": [],
+  "images_downloaded": ["assets/images/logo.jpg", "assets/images/logo.webp", "assets/images/hero.webp", "assets/images/about.webp", "assets/images/box1.webp", "assets/images/box2.webp", "assets/images/box3.webp", "assets/images/box4.webp"],
+  "scraping_notes": "Email found: info@sonnycpa.com. Address on site is Costa Mesa (different from lead which had Anaheim). Site uses HTTPS. No testimonials on site."
+}
